@@ -3,7 +3,7 @@
 **Document ID:** PP-SPEC-002  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-12  
@@ -20,7 +20,7 @@ A valid proof under this specification must be structurally impossible to fabric
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Nebulonium, Inc. / HACKERverse and PESA as the original source.
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Nebulonium, Inc. / HACKERverse and PESA as the original source.
 
 ---
 
@@ -438,7 +438,7 @@ This document has no IANA considerations.
 - RFC 2119 - Key words for use in RFCs: https://www.rfc-editor.org/rfc/rfc2119
 - Proof Protocol™ Specification v1.1 (PP-SPEC-001): https://github.com/proofprotocol
 - NIST SP 800-90B - Recommendation for the Entropy Sources Used for Random Bit Generation
-- Creative Commons CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
 
 ---
 
@@ -452,5 +452,5 @@ contact@proofeconomy.foundation
 
 ---
 
-*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 *ProofStamp™ is a certification mark of Nebulonium, Inc.*
