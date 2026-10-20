@@ -20,7 +20,7 @@ A valid proof under this specification must be structurally impossible to fabric
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Nebulonium, Inc. / HACKERverse and PESA as the original source.
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Craig Thomas Ellrod and PESA as the original source.
 
 ---
 
@@ -452,5 +452,5 @@ contact@proofeconomy.foundation
 
 ---
 
-*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
-*ProofStamp™ is a certification mark of Nebulonium, Inc.*
+*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*ProofStamp™ is a certification mark of Craig Thomas Ellrod.*
