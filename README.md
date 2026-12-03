@@ -6,14 +6,14 @@
 **Version:** 1.0  
 **Status:** Published  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-12  
 
 ## Cite as
 
 Ellrod, C. (2026). PP-SPEC-002: Proof Validity Specification.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
+Zenodo. https://doi.org/10.5281/zenodo.21379780
 
 ---
 
@@ -27,7 +27,7 @@ A valid proof under this specification must be structurally impossible to fabric
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Craig Thomas Ellrod and PESA as the original source.
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Craig Thomas Ellrod as the original source.
 
 ---
 
@@ -535,11 +535,10 @@ This document has no IANA considerations.
 
 ## 11. Authors
 
-Proof Economy™ Standards Alliance (PESA)  
-https://proofeconomy.foundation  
-contact@proofeconomy.foundation  
+Craig Thomas Ellrod (ORCID iD 0009-0004-1058-7666)  
+CraigEllrod@gmail.com
 
-*This specification is maintained by PESA. Governance of this specification follows the PESA practitioner-led model. Vendors may contribute but do not govern.*
+*This specification is maintained by Craig Thomas Ellrod. Governance is planned to move to the Proof Economy Standards Alliance (PESA), a practitioner-led body that is not yet formed. Vendors may contribute but do not govern.*
 
 ---
 
