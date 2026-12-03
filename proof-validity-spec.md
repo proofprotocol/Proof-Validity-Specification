@@ -3,7 +3,7 @@
 **Document ID:** PP-SPEC-002  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-12  
@@ -451,5 +451,5 @@ CraigEllrod@gmail.com
 
 ---
 
-*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 *ProofStamp™ is a certification mark of Craig Thomas Ellrod.*
