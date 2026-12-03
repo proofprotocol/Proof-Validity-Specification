@@ -3,7 +3,7 @@
 **Document ID:** PP-SPEC-002  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-12  
@@ -20,7 +20,7 @@ A valid proof under this specification must be structurally impossible to fabric
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Craig Thomas Ellrod as the original source.
+This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); earlier releases were released under the Apache License 2.0. You are free to share and adapt this document for any purpose, including commercially, provided appropriate credit is given to Craig Thomas Ellrod as the original source.
 
 ---
 
@@ -438,7 +438,7 @@ This document has no IANA considerations.
 - RFC 2119 - Key words for use in RFCs: https://www.rfc-editor.org/rfc/rfc2119
 - Proof Protocol™ Specification v1.1 (PP-SPEC-001): https://github.com/proofprotocol
 - NIST SP 800-90B - Recommendation for the Entropy Sources Used for Random Bit Generation
-- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (earlier releases: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0)
 
 ---
 
@@ -451,5 +451,5 @@ CraigEllrod@gmail.com
 
 ---
 
-*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 *ProofStamp™ is a certification mark of Craig Thomas Ellrod.*
